@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="北京凌云工作室内部管理平台，本地化存储的团队协作与人事管理工具。">
+  <title>北京凌云工作室 · 内部管理平台</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div id="boot-screen" class="boot-screen">
+    <div class="boot-logo" aria-hidden="true">
+      <svg viewBox="0 0 44 44" width="44" height="44" fill="none">
+        <path d="M22 4.5 39 14v16L22 39.5 5 30V14L22 4.5Z" stroke="#0052d9" stroke-width="2"/>
+        <path d="m13 21.5 5.4 5.4L31.5 13" stroke="#0052d9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="boot-title">北京凌云工作室</div>
+    <div class="boot-sub">正在载入内部管理平台…</div>
+    <div class="boot-bar"><span></span></div>
+  </div>
+
+  <!-- 登录页 -->
+  <div id="login-view" class="login-view is-hidden">
+    <section class="login-brand">
+      <div class="login-brand__mesh" aria-hidden="true"></div>
+      <div class="login-brand__grid" aria-hidden="true"></div>
+      <div class="login-brand__ring login-brand__ring--one" aria-hidden="true"></div>
+      <div class="login-brand__ring login-brand__ring--two" aria-hidden="true"></div>
+
+      <div class="brand-lockup">
+        <div class="brand-symbol" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <path d="M24 5 42.2 15.5v17L24 43 5.8 32.5v-17L24 5Z" stroke="rgba(255,255,255,.92)" stroke-width="1.8"/>
+            <path d="M15 27.2c1.4-5.1 5.4-8.4 10.7-9.7-1.2 4.2-3.7 7.4-7.4 9.6h6.1c4.3 0 7.4 3.1 8.2 7.3-4.8.8-8.9-.6-11.8-4-2.1 2.6-4.8 4.2-8.2 4.7-.2-3.4 1-6.2 3.5-8.5l-1.1.6Z" fill="#fff"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">北京凌云工作室</div>
+          <div class="brand-en">LINGYUN STUDIO</div>
+        </div>
+      </div>
+
+      <div class="login-hero">
+        <div class="login-eyebrow"><span></span> INTERNAL WORKSPACE</div>
+        <h1>让每一次协作<br><em>更简单、更高效</em></h1>
+        <p>人员、假勤、档案与用印，汇聚于一个安全、清晰的工作空间，让团队专注于真正重要的事。</p>
+        <div class="login-features">
+          <div class="login-feature">
+            <span class="login-feature__icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 4.5 6.8v5.6c0 4.5 3.2 7.2 7.5 8.6 4.3-1.4 7.5-4.1 7.5-8.6V6.8L12 3Z" stroke="currentColor" stroke-width="1.6"/><path d="m8.8 12 2.1 2.1 4.3-4.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div><strong>本地化存储</strong><span>核心数据保存在本机浏览器</span></div>
+          </div>
+          <div class="login-feature">
+            <span class="login-feature__icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M16 20v-1.8c0-2.2-1.8-4-4-4H6.8c-2.2 0-4 1.8-4 4V20M9.4 10.6a3.8 3.8 0 1 0 0-7.6 3.8 3.8 0 0 0 0 7.6ZM21.2 20v-1.8c0-1.7-1-3.1-2.6-3.7M15.8 3.2a3.8 3.8 0 0 1 0 7.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <div><strong>一体化协同</strong><span>人事、假勤、用印集中管理</span></div>
+          </div>
+          <div class="login-feature">
+            <span class="login-feature__icon">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="3.5" width="16" height="17" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <div><strong>规范可追溯</strong><span>审批与登录记录全程留痕</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="login-brand__footer">
+        <span>北京 · 朝阳</span>
+        <span class="dot"></span>
+        <span>仅限工作室内部使用</span>
+        <span class="login-brand__copy">© 2026 Lingyun Studio</span>
+      </div>
+    </section>
+
+    <section class="login-panel">
+      <div class="login-panel__top">
+        <span class="local-chip"><span class="local-chip__dot"></span> 本地安全模式</span>
+      </div>
+
+      <div class="mobile-brand">
+        <span class="mobile-brand__mark">
+          <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <rect width="48" height="48" rx="12" fill="url(#mobileBrandGradient)"/>
+            <path d="M24 8 38 16v15L24 39 10 31V16L24 8Z" stroke="rgba(255,255,255,.8)" stroke-width="1.5"/>
+            <path d="M16.2 27.4c1.1-4.2 4.4-7.1 9-8.4-1 3.7-3.1 6.4-6.2 8.2h5.1c3.7 0 6.3 2.6 7 6.2-4.1.7-7.5-.5-10-3.4-1.8 2.2-4 3.6-6.9 4-.2-2.9.9-5.3 3-7.2l-1 .6Z" fill="#fff"/>
+            <defs><linearGradient id="mobileBrandGradient" x1="4" y1="2" x2="44" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#0a75ff"/><stop offset="1" stop-color="#0047c9"/></linearGradient></defs>
+          </svg>
+        </span>
+        <div><strong>北京凌云工作室</strong><span>INTERNAL MANAGEMENT PLATFORM</span></div>
+      </div>
+
+      <div class="login-card">
+        <div id="login-pane">
+          <div class="login-card__eyebrow">WELCOME BACK</div>
+          <h2>欢迎回来</h2>
+          <p class="login-card__sub">登录北京凌云工作室内部管理平台</p>
+
+          <form id="login-form" class="login-form" autocomplete="on" novalidate>
+            <div class="field">
+              <label for="login-name">姓名或账号</label>
+              <div class="input-affix">
+                <span class="input-affix__icon">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                </span>
+                <input id="login-name" name="name" type="text" maxlength="30" placeholder="请输入姓名或登录账号" autocomplete="username" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="login-password">登录密码</label>
+              <div class="input-affix">
+                <span class="input-affix__icon">
+                  <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="10" width="16" height="11" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14.5v2.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                </span>
+                <input id="login-password" name="password" type="password" maxlength="64" placeholder="请输入登录密码" autocomplete="current-password" required>
+                <button type="button" class="input-affix__action" id="toggle-login-password" aria-label="显示密码">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M2.5 12s3.5-6.2 9.5-6.2S21.5 12 21.5 12s-3.5 6.2-9.5 6.2S2.5 12 2.5 12Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.8" stroke="currentColor" stroke-width="1.6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div id="login-error" class="form-alert is-hidden" role="alert"></div>
+            <button type="submit" class="btn btn-primary btn-login" id="login-submit">
+              <span class="btn-label">登 录</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none"><path d="M5 12h14M14 7l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </form>
+
+          <div class="login-safety">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none"><path d="M12 3 5 6.2v5.2c0 4.1 2.9 6.6 7 7.9 4.1-1.3 7-3.8 7-7.9V6.2L12 3Z" stroke="currentColor" stroke-width="1.6"/><path d="m9 11.8 2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>密码采用 PBKDF2 哈希后保存在本机，平台不会向外部服务器上传业务数据。</span>
+          </div>
+        </div>
+
+        <div id="register-pane" class="is-hidden">
+          <button type="button" class="back-login" id="back-to-login">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none"><path d="M19 12H5M10 7l-5 5 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            返回登录
+          </button>
+          <div class="login-card__eyebrow">CREATE ACCOUNT</div>
+          <h2>注册内部账号</h2>
+          <p class="login-card__sub">使用真实姓名注册，便于与员工档案自动匹配</p>
+
+          <form id="register-form" class="login-form" autocomplete="off" novalidate>
+            <div class="field">
+              <label for="register-name">姓名</label>
+              <div class="input-affix">
+                <span class="input-affix__icon">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                </span>
+                <input id="register-name" name="name" type="text" maxlength="30" placeholder="请输入真实姓名（同时作为登录账号）" autocomplete="name" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="register-password">设置密码</label>
+              <div class="input-affix">
+                <span class="input-affix__icon">
+                  <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="10" width="16" height="11" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14.5v2.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                </span>
+                <input id="register-password" name="password" type="password" minlength="6" maxlength="64" placeholder="至少 6 位字符" autocomplete="new-password" required>
+                <button type="button" class="input-affix__action" id="toggle-register-password" aria-label="显示密码">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M2.5 12s3.5-6.2 9.5-6.2S21.5 12 21.5 12s-3.5 6.2-9.5 6.2S2.5 12 2.5 12Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.8" stroke="currentColor" stroke-width="1.6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="register-confirm">确认密码</label>
+              <div class="input-affix">
+                <span class="input-affix__icon">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M9 12.5 11.2 15 15.5 9.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                </span>
+                <input id="register-confirm" name="confirm" type="password" maxlength="64" placeholder="请再次输入密码" autocomplete="new-password" required>
+              </div>
+            </div>
+            <div id="register-error" class="form-alert is-hidden" role="alert"></div>
+            <button type="submit" class="btn btn-primary btn-login" id="register-submit">
+              <span class="btn-label">创建账号</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none"><path d="M5 12h14M14 7l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </form>
+          <p class="register-note">新账号默认角色为「员工」。如需管理权限，请联系管理员在后台调整。</p>
+        </div>
+      </div>
+
+      <div class="login-register-corner" id="login-corner">
+        <span>还没有内部账号？</span>
+        <button type="button" id="show-register">
+          立即注册
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none"><path d="M5 12h14M14 7l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+
+      <div class="login-panel__bottom">
+        <span>北京凌云工作室内部管理平台</span>
+        <span class="login-panel__dot"></span>
+        <span>v1.0 · Local</span>
+      </div>
+    </section>
+  </div>
+
+  <!-- 主应用 -->
+  <div id="app-shell" class="app-shell is-hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar__brand">
+        <a class="sidebar__logo" href="#dashboard" aria-label="返回工作台">
+          <span class="sidebar__logo-mark">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <rect width="48" height="48" rx="12" fill="url(#sidebarGradient)"/>
+              <path d="M24 8 38 16v15L24 39 10 31V16L24 8Z" stroke="rgba(255,255,255,.82)" stroke-width="1.5"/>
+              <path d="M16.2 27.4c1.1-4.2 4.4-7.1 9-8.4-1 3.7-3.1 6.4-6.2 8.2h5.1c3.7 0 6.3 2.6 7 6.2-4.1.7-7.5-.5-10-3.4-1.8 2.2-4 3.6-6.9 4-.2-2.9.9-5.3 3-7.2l-1 .6Z" fill="#fff"/>
+              <defs><linearGradient id="sidebarGradient" x1="4" y1="2" x2="44" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#0a75ff"/><stop offset="1" stop-color="#0047c9"/></linearGradient></defs>
+            </svg>
+          </span>
+          <span class="sidebar__logo-text">
+            <strong>北京凌云工作室</strong>
+            <small>内部管理平台</small>
+          </span>
+        </a>
+        <button type="button" class="sidebar__close" id="sidebar-close" aria-label="关闭菜单">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <nav class="sidebar__nav" id="sidebar-nav" aria-label="主导航"></nav>
+      <div class="sidebar__footer">
+        <div class="sidebar__storage">
+          <div class="sidebar__storage-icon">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none"><ellipse cx="12" cy="5.5" rx="7.5" ry="3" stroke="currentColor" stroke-width="1.6"/><path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6M4.5 11.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <div><strong>本地数据空间</strong><span id="storage-hint">数据已自动保存</span></div>
+          <span class="sidebar__storage-dot" title="本地存储正常"></span>
+        </div>
+        <div class="sidebar__version">LINGYUN WORKSPACE · V1.0</div>
+      </div>
+    </aside>
+
+    <div class="sidebar-scrim" id="sidebar-scrim"></div>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar__left">
+          <button type="button" class="icon-button topbar__menu" id="sidebar-toggle" aria-label="打开菜单">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+          <div class="breadcrumb" id="breadcrumb"></div>
+        </div>
+        <div class="topbar__right">
+          <div class="topbar__date" id="topbar-date"></div>
+          <div class="topbar__divider"></div>
+          <button type="button" class="bell-button" id="notification-bell" aria-label="查看通知">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M18 8.5a6 6 0 0 0-12 0c0 7-2.5 7-2.5 8.5h17C20.5 15.5 18 15.5 18 8.5ZM9.5 20h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="bell-button__dot is-hidden" id="notification-dot"></span>
+          </button>
+          <div class="topbar__divider"></div>
+          <div class="profile-menu">
+            <button type="button" class="profile-button" id="profile-button" aria-haspopup="true" aria-expanded="false">
+              <span class="avatar avatar--nav" id="nav-avatar">管</span>
+              <span class="profile-button__text">
+                <strong id="nav-user-name">系统管理员</strong>
+                <span id="nav-user-role">管理员</span>
+              </span>
+              <svg class="profile-button__chevron" viewBox="0 0 24 24" width="15" height="15" fill="none"><path d="m7 9.5 5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="profile-dropdown is-hidden" id="profile-dropdown">
+              <div class="profile-dropdown__head">
+                <span class="avatar avatar--lg" id="dropdown-avatar">管</span>
+                <div><strong id="dropdown-name">系统管理员</strong><span id="dropdown-role">管理员</span></div>
+              </div>
+              <div class="profile-dropdown__sep"></div>
+              <button type="button" class="profile-dropdown__item" data-action="change-password">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none"><rect x="4" y="10" width="16" height="11" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                修改登录密码
+              </button>
+              <button type="button" class="profile-dropdown__item profile-dropdown__item--danger" data-action="logout">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                退出登录
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="main" id="main-content" tabindex="-1"></main>
+      <footer class="app-footer">
+        <span>北京凌云工作室 · 内部管理平台</span>
+        <span class="app-footer__sep"></span>
+        <span>本地化安全存储</span>
+        <span class="app-footer__spacer"></span>
+        <span id="footer-year">© 2026 Lingyun Studio</span>
+      </footer>
+    </div>
+  </div>
+
+  <div class="notification-panel is-hidden" id="notification-panel">
+    <div class="notification-panel__head">
+      <div><strong>通知提醒</strong><span id="notification-count">0 条未读</span></div>
+      <button type="button" class="icon-button" data-action="close-notifications" aria-label="关闭">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="notification-panel__body" id="notification-list"></div>
+    <button type="button" class="notification-panel__all" data-nav="announcements">查看全部通知公告</button>
+  </div>
+
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <div id="modal-root"></div>
+  <div id="print-root" class="print-root"></div>
+
+  <noscript>
+    <div style="padding:40px;font-family:sans-serif;text-align:center;">请启用 JavaScript 后使用北京凌云工作室内部管理平台。</div>
+  </noscript>
+
+  <script src="assets/store.js" defer></script>
+  <script src="assets/ui.js" defer></script>
+  <script src="assets/xlsx.js" defer></script>
+  <script src="assets/docx.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
